@@ -51,35 +51,62 @@
         </div>
       </div>
 
-      <!-- Decorative: a long timeline whose highlighted segment becomes a vertical clip -->
-      <svg class="hero-art" viewBox="0 0 420 440" role="img" aria-label="Illustration: a highlighted part of a long video timeline turned into a vertical short clip">
+      <!-- Exploded view of one clip: the full stream, the cut, the captions and the finished short -->
+      <svg class="hero-art xv" viewBox="0 0 460 475" role="img" aria-label="Exploded view of a clip: the full stream at the bottom, then the 9:16 cut, then the captions, and the finished short on top">
         <defs>
-          <linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6b4a"/><stop offset="1" stop-color="#ffc24a"/></linearGradient>
-          <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#232a3d"/><stop offset="1" stop-color="#151924"/></linearGradient>
+          <linearGradient id="hxs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#232a3d"/><stop offset="1" stop-color="#151924"/></linearGradient>
         </defs>
-        <!-- phone frame -->
-        <rect x="120" y="10" width="190" height="330" rx="26" fill="#151924" stroke="#2a3042" stroke-width="2"/>
-        <rect x="132" y="22" width="166" height="306" rx="18" fill="url(#screen)"/>
-        <circle cx="215" cy="150" r="34" fill="rgba(255,107,74,.16)"/>
-        <path d="M205 132v36l30-18z" fill="#ff6b4a"/>
-        <rect x="150" y="250" width="130" height="12" rx="6" fill="#eef0f5" opacity=".9"/>
-        <rect x="165" y="270" width="100" height="10" rx="5" fill="#ffc24a" opacity=".85"/>
-        <rect x="150" y="306" width="130" height="4" rx="2" fill="#2a3042"/>
-        <rect x="150" y="306" width="70" height="4" rx="2" fill="url(#hg)"/>
-        <!-- crop corners -->
-        <path d="M108 40v-24h24M322 40v-24h-24M108 310v24h24M322 310v24h-24" fill="none" stroke="#ff6b4a" stroke-width="4" stroke-linecap="round"/>
-        <!-- connector -->
-        <path d="M215 352v22" stroke="#2a3042" stroke-width="2" stroke-dasharray="4 5"/>
-        <!-- long timeline -->
-        <rect x="10" y="380" width="400" height="44" rx="12" fill="#151924" stroke="#2a3042"/>
-        <g fill="#2a3042">
-          <rect x="24" y="394" width="6" height="16" rx="2"/><rect x="36" y="390" width="6" height="24" rx="2"/><rect x="48" y="396" width="6" height="12" rx="2"/><rect x="60" y="392" width="6" height="20" rx="2"/><rect x="72" y="397" width="6" height="10" rx="2"/><rect x="84" y="391" width="6" height="22" rx="2"/><rect x="96" y="395" width="6" height="14" rx="2"/><rect x="108" y="393" width="6" height="18" rx="2"/><rect x="120" y="397" width="6" height="10" rx="2"/><rect x="132" y="392" width="6" height="20" rx="2"/>
-          <rect x="288" y="394" width="6" height="16" rx="2"/><rect x="300" y="390" width="6" height="24" rx="2"/><rect x="312" y="396" width="6" height="12" rx="2"/><rect x="324" y="392" width="6" height="20" rx="2"/><rect x="336" y="397" width="6" height="10" rx="2"/><rect x="348" y="391" width="6" height="22" rx="2"/><rect x="360" y="395" width="6" height="14" rx="2"/><rect x="372" y="393" width="6" height="18" rx="2"/><rect x="384" y="396" width="6" height="12" rx="2"/>
-        </g>
-        <rect x="146" y="384" width="134" height="36" rx="8" fill="rgba(255,107,74,.14)" stroke="url(#hg)" stroke-width="2"/>
-        <g fill="url(#hg)">
-          <rect x="156" y="392" width="6" height="20" rx="2"/><rect x="168" y="388" width="6" height="28" rx="2"/><rect x="180" y="390" width="6" height="24" rx="2"/><rect x="192" y="387" width="6" height="30" rx="2"/><rect x="204" y="389" width="6" height="26" rx="2"/><rect x="216" y="386" width="6" height="32" rx="2"/><rect x="228" y="390" width="6" height="24" rx="2"/><rect x="240" y="388" width="6" height="28" rx="2"/><rect x="252" y="392" width="6" height="20" rx="2"/><rect x="264" y="390" width="6" height="24" rx="2"/>
-        </g>
+        <path d="M165 95V385" stroke="#2a3042" stroke-width="1.5" stroke-dasharray="3 6"/>
+
+        <!-- 1. Full stream -->
+        <g class="hv" style="--h:10px"><g class="ly" style="--c:-123px">
+          <g transform="translate(165 392) matrix(.866 .5 -.866 .5 0 0) translate(-100 -56)"><rect width="200" height="112" rx="10" fill="#07080b"/></g>
+          <g transform="translate(165 385) matrix(.866 .5 -.866 .5 0 0) translate(-100 -56)">
+            <rect width="200" height="112" rx="10" fill="#151924" stroke="#2a3042" stroke-width="1.5"/>
+            <rect x="10" y="10" width="180" height="64" rx="6" fill="#1c2130"/>
+            <circle cx="52" cy="42" r="15" fill="#9d8cff" opacity=".45"/>
+            <rect x="84" y="30" width="86" height="8" rx="4" fill="#2a3042"/>
+            <rect x="84" y="46" width="60" height="8" rx="4" fill="#2a3042"/>
+            <rect x="10" y="84" width="180" height="18" rx="5" fill="#0c0e13"/>
+            <rect x="112" y="84" width="40" height="18" rx="4" fill="rgba(255,107,74,.35)" stroke="#ff6b4a" stroke-width="1.5"/>
+          </g>
+          <g class="lb"><path class="xl" d="M300 407H312"/><circle class="xp" cx="300" cy="407" r="3"/><text class="xt" x="320" y="408">The full stream</text><text class="xd" x="320" y="426">Hours of footage</text></g>
+        </g></g>
+
+        <!-- 2. The cut -->
+        <g class="hv" style="--h:3px"><g class="ly" style="--c:-19px">
+          <g transform="translate(165 275) matrix(.866 .5 -.866 .5 0 0) translate(-45 -80)">
+            <rect width="90" height="160" rx="10" fill="rgba(255,107,74,.10)" stroke="#ff6b4a" stroke-width="2" stroke-dasharray="6 5"/>
+            <path d="M8 22V8h14M82 22V8H68M8 138v14h14M82 138v14H68" fill="none" stroke="#ff6b4a" stroke-width="3.5" stroke-linecap="round"/>
+          </g>
+          <g class="lb"><path class="xl" d="M273 257.5H312"/><circle class="xp" cx="273" cy="257.5" r="3"/><text class="xt" x="320" y="258.5">The cut</text><text class="xd" x="320" y="276.5">One moment, 9:16</text></g>
+        </g></g>
+
+        <!-- 3. Captions -->
+        <g class="hv" style="--h:-3px"><g class="ly" style="--c:65px">
+          <g transform="translate(165 185) matrix(.866 .5 -.866 .5 0 0) translate(-45 -80)">
+            <rect width="90" height="160" rx="10" fill="rgba(238,240,245,.03)" stroke="#3a4258" stroke-width="1.5" stroke-dasharray="4 5"/>
+            <rect x="12" y="104" width="66" height="10" rx="5" fill="#eef0f5"/>
+            <rect x="20" y="120" width="50" height="9" rx="4.5" fill="#ffc24a"/>
+          </g>
+          <g class="lb"><path class="xl" d="M273 167.5H312"/><circle class="xp" cx="273" cy="167.5" r="3"/><text class="xt" x="320" y="168.5">Captions</text><text class="xd" x="320" y="186.5">Readable on mute</text></g>
+        </g></g>
+
+        <!-- 4. The finished short -->
+        <g class="hv" style="--h:-10px"><g class="ly" style="--c:149px">
+          <g transform="translate(165 102) matrix(.866 .5 -.866 .5 0 0) translate(-48 -85)"><rect width="96" height="170" rx="16" fill="#07080b"/></g>
+          <g transform="translate(165 95) matrix(.866 .5 -.866 .5 0 0) translate(-48 -85)">
+            <rect width="96" height="170" rx="16" fill="#151924" stroke="#3a4258" stroke-width="2"/>
+            <rect x="6" y="6" width="84" height="158" rx="11" fill="url(#hxs)"/>
+            <circle cx="48" cy="68" r="17" fill="rgba(255,107,74,.2)"/>
+            <path d="M43 59v18l14-9z" fill="#ff6b4a"/>
+            <rect x="16" y="112" width="64" height="8" rx="4" fill="#eef0f5" opacity=".9"/>
+            <rect x="24" y="126" width="48" height="7" rx="3.5" fill="#ffc24a" opacity=".85"/>
+            <rect x="14" y="150" width="68" height="3" rx="1.5" fill="#2a3042"/>
+            <rect x="14" y="150" width="36" height="3" rx="1.5" fill="#ff6b4a"/>
+          </g>
+          <g class="lb"><path class="xl" d="M280 76.5H312"/><circle class="xp" cx="280" cy="76.5" r="3"/><text class="xt" x="320" y="77.5">The short</text><text class="xd" x="320" y="95.5">Posted on schedule</text></g>
+        </g></g>
       </svg>
     </div>
   </section>
@@ -168,8 +195,7 @@
         <p>AB Uploader is a small program that runs on the channel owner's own computer. It uploads and schedules the studio's own short videos to the studio's own YouTube channels, AB Stream Moments and The Pitch Room, and reads those channels' basic video statistics.</p>
         <p class="note">It is a private tool, used only by the channel owner. It is not offered to the public, and nobody else signs in to it.</p>
         <p><a href="privacy.html">Read the AB Uploader privacy policy</a></p>
-      </div>
-      <div class="panel">
+        <div class="panel">
         <dl>
           <div>
             <dt>Who uses it</dt>
@@ -189,6 +215,65 @@
           </div>
         </dl>
       </div>
+      </div>
+      <figure class="xfig">
+        <svg class="xv" viewBox="0 0 460 435" role="img" aria-label="Exploded view of one upload: the video file at the bottom, then its title and description, then its publish time, and the channel check on top">
+          <path d="M160 90V360" stroke="#2a3042" stroke-width="1.5" stroke-dasharray="3 6"/>
+
+          <!-- 1. Video file -->
+          <g class="hv" style="--h:10px"><g class="ly" style="--c:-123px">
+            <g transform="translate(160 367) matrix(.866 .5 -.866 .5 0 0) translate(-75 -50)"><rect width="150" height="100" rx="10" fill="#07080b"/></g>
+            <g transform="translate(160 360) matrix(.866 .5 -.866 .5 0 0) translate(-75 -50)">
+              <rect width="150" height="100" rx="10" fill="#151924" stroke="#2a3042" stroke-width="1.5"/>
+              <rect x="10" y="10" width="130" height="80" rx="6" fill="#1c2130"/>
+              <path d="M22 16h8M40 16h8M58 16h8M76 16h8M94 16h8M112 16h8M22 84h8M40 84h8M58 84h8M76 84h8M94 84h8M112 84h8" stroke="#2a3042" stroke-width="4" stroke-linecap="round"/>
+              <path d="M67 38v24l20-12z" fill="#ff6b4a"/>
+            </g>
+            <g class="lb"><path class="xl" d="M268 372.5H290"/><circle class="xp" cx="268" cy="372.5" r="3"/><text class="xt" x="298" y="373.5">Video file</text><text class="xd" x="298" y="391.5">The finished short</text></g>
+          </g></g>
+
+          <!-- 2. Title and description -->
+          <g class="hv" style="--h:3px"><g class="ly" style="--c:-39px">
+            <g transform="translate(160 277) matrix(.866 .5 -.866 .5 0 0) translate(-75 -50)"><rect width="150" height="100" rx="10" fill="#07080b"/></g>
+            <g transform="translate(160 270) matrix(.866 .5 -.866 .5 0 0) translate(-75 -50)">
+              <rect width="150" height="100" rx="10" fill="#151924" stroke="#2a3042" stroke-width="1.5"/>
+              <rect x="14" y="16" width="100" height="10" rx="5" fill="#eef0f5" opacity=".9"/>
+              <rect x="14" y="38" width="122" height="6" rx="3" fill="#a6adbd" opacity=".5"/>
+              <rect x="14" y="51" width="110" height="6" rx="3" fill="#a6adbd" opacity=".5"/>
+              <rect x="14" y="64" width="118" height="6" rx="3" fill="#a6adbd" opacity=".5"/>
+              <rect x="14" y="77" width="72" height="6" rx="3" fill="#a6adbd" opacity=".5"/>
+            </g>
+            <g class="lb"><path class="xl" d="M268 282.5H290"/><circle class="xp" cx="268" cy="282.5" r="3"/><text class="xt" x="298" y="283.5">Details</text><text class="xd" x="298" y="301.5">Title and description</text></g>
+          </g></g>
+
+          <!-- 3. Publish time -->
+          <g class="hv" style="--h:-3px"><g class="ly" style="--c:45px">
+            <g transform="translate(160 187) matrix(.866 .5 -.866 .5 0 0) translate(-75 -50)"><rect width="150" height="100" rx="10" fill="#07080b"/></g>
+            <g transform="translate(160 180) matrix(.866 .5 -.866 .5 0 0) translate(-75 -50)">
+              <rect width="150" height="100" rx="10" fill="#151924" stroke="#2a3042" stroke-width="1.5"/>
+              <circle cx="42" cy="50" r="22" fill="rgba(255,194,74,.12)" stroke="#ffc24a" stroke-width="3"/>
+              <path d="M42 50V35M42 50l10 6" stroke="#ffc24a" stroke-width="3" stroke-linecap="round"/>
+              <rect x="78" y="40" width="58" height="8" rx="4" fill="#eef0f5" opacity=".85"/>
+              <rect x="78" y="56" width="40" height="6" rx="3" fill="#a6adbd" opacity=".5"/>
+            </g>
+            <g class="lb"><path class="xl" d="M268 192.5H290"/><circle class="xp" cx="268" cy="192.5" r="3"/><text class="xt" x="298" y="193.5">Publish time</text><text class="xd" x="298" y="211.5">Goes public on schedule</text></g>
+          </g></g>
+
+          <!-- 4. Channel check -->
+          <g class="hv" style="--h:-10px"><g class="ly" style="--c:129px">
+            <g transform="translate(160 97) matrix(.866 .5 -.866 .5 0 0) translate(-75 -50)"><rect width="150" height="100" rx="10" fill="#07080b"/></g>
+            <g transform="translate(160 90) matrix(.866 .5 -.866 .5 0 0) translate(-75 -50)">
+              <rect width="150" height="100" rx="10" fill="#151924" stroke="#9d8cff" stroke-width="1.5"/>
+              <circle cx="42" cy="50" r="22" fill="rgba(157,140,255,.18)"/>
+              <path d="M32 50l7 7 14-14" fill="none" stroke="#9d8cff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="78" y="42" width="56" height="8" rx="4" fill="#eef0f5" opacity=".85"/>
+              <rect x="78" y="58" width="44" height="6" rx="3" fill="#a6adbd" opacity=".5"/>
+            </g>
+            <g class="lb"><path class="xl" d="M268 102.5H290"/><circle class="xp" cx="268" cy="102.5" r="3"/><text class="xt" x="298" y="103.5">Channel check</text><text class="xd" x="298" y="121.5">Only our own channels</text></g>
+          </g></g>
+        </svg>
+        <figcaption>What AB Uploader handles for each clip, from the file up to the channel check.</figcaption>
+      </figure>
     </div>
   </section>
 </main>
